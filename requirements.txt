@@ -1,0 +1,6 @@
+# Core dependencies for Virtual Mouse project
+opencv-python
+mediapipe
+pyautogui
+numpy
+

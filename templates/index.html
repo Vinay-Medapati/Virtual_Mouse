@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Virtual Mouse Control</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #eef;
+            padding: 40px;
+            text-align: center;
+        }
+        h1 {
+            color: green;
+        }
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .start {
+            background-color: green;
+            color: white;
+        }
+        .stop {
+            background-color: red;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Virtual Mouse by Hand Gestures</h1>
+    <form method="post" action="/start">
+        <button class="start">Start Virtual Mouse</button>
+    </form>
+    <form method="post" action="/stop">
+        <button class="stop">Stop Virtual Mouse</button>
+    </form>
+    <p>Use ESC key to exit camera window.</p>
+    <p>☝️Move mouse: Index finger</p>
+    <p>👌Left click: Index + Thumb</p>
+    <p>🤏Right click: Middle + Thumb</p>
+    <p>✌️Scroll up: Index + Middle up</p>
+    <p>🤘Scroll down: Index + Little up</p>
+</body>
+</html>
